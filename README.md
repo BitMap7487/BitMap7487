@@ -1,15 +1,3 @@
-<h1 align="center">Hi <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="25px">, I'm @BitMap7487</h1>
+<p><img src="assets/header.svg" width="100%" align="top" alt="BitMap7487, web developer from the Netherlands"></p>
 
----
-
-✨ I'm a Student and CSharp Developer. 
-
-I love sharing my knowledge with others. When I'm not coding, you can find me geeking about Anime or playing Games.
-
-- 😄 My Pronouns: He/Him
-- 💬 Ask me about: C# and JavaScript.
-- ⚡ Fun fact: Even tho I'm still a Student, Currently in year one of software development
-
----
-
-<p><img align="center" src="https://github-readme-stats.vercel.app/api?username=BitMap7487&show_icons=true&theme=dark" alt="BitMap7487" /></p>
+<p><a href="https://github.com/BitMap7487/KeyDeck"><img src="assets/keydeck.svg" width="100%" align="top" alt="KeyDeck, a keyboard launcher for Windows"></a><a href="https://github.com/BitMap7487/BlockyTK"><img src="assets/blockytk.svg" width="58%" align="top" alt="BlockyTK"></a><a href="https://github.com/BitMap7487/minescript-c2"><img src="assets/minescript-c2.svg" width="42%" align="top" alt="Minescript C2"></a><a href="https://github.com/BitMap7487/FileSafe"><img src="assets/filesafe.svg" width="58%" align="top" alt="FileSafe"></a><a href="https://github.com/BitMap7487/Litematica-Excel"><img src="assets/litematica-excel.svg" width="42%" align="top" alt="Litematica Excel"></a><img src="assets/toolbox.svg" width="100%" align="top" alt="Toolbox: C#, Python, TypeScript, PHP, Rust"><img src="assets/activity.svg" width="100%" align="top" alt="212 contributions in the last year"><img src="assets/worldmap.svg" width="100%" align="top" alt="World map: 2021 to 2026"><a href="https://github.com/BitMap7487?tab=repositories"><img src="assets/continue.svg" width="100%" align="top" alt="Continue? Browse my repos"></a></p>
