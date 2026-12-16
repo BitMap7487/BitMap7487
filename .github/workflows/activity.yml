@@ -16,6 +16,9 @@ jobs:
       - run: node .github/scripts/activity.mjs
         env:
           GITHUB_TOKEN: ${{ github.token }}
+      - run: node .github/scripts/garden.mjs
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
       - run: |
           git diff --quiet && exit 0
           git config user.name 'github-actions[bot]'
